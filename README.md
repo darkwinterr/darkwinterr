@@ -15,7 +15,7 @@
 <p align="center"><img src="assets/h-projects.png" width="100%" alt="My Projects" /></p>
 
 <p align="center">
-  <img src="assets/sky-wide.gif" width="100%" alt="" />
+  <img src="assets/snow-forest.gif" width="100%" alt="" />
 </p>
 
 <table>
