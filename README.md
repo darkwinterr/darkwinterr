@@ -33,6 +33,7 @@
       <h3>🌙 Other work</h3>
       <p>
         <a href="https://github.com/darkwinterr/rainify"><b>Rainify</b></a> · a full Spotify makeover with 30+ add-ons and themes<br>
+        <a href="https://github.com/darkwinterr/r9inycord/releases/latest"><b>R9inycord</b></a> · my remake of Vencord for Discord<br>
         <b>Outfit Maker bot</b> · one-command Discord setup with button verification<br>
         <a href="https://darkwinter.lol/rain"><b>My Darkwinter page</b></a> · every link of mine in one place
       </p>
