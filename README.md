@@ -56,7 +56,7 @@
 
 <p align="center"><img src="assets/h-contact.png" width="100%" alt="Contact Me" /></p>
 
-<img src="assets/sky-moon.gif" align="left" width="280" alt="" />
+<img src="assets/contact-glasses.jpg" align="left" width="280" alt="" />
 
 <br>
 
