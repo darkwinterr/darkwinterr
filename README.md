@@ -1,116 +1,78 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=UnifrakturMaguntia&size=40&pause=1200&color=c9184a&center=true&vCenter=true&width=520&height=60&lines=Rain%27s+crypt+%E2%80%A0;welcome+to+darkwinter+%E2%98%BE)](https://darkwinter.lol)
-
-<!---
-Show profile views
--->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=darkwinterr&color=4a0d1f&style=for-the-badge&label=SOULS+WHO+VISITED">
-</p> <br>
-
-<p>
-<img align="left" src="assets/profile.png" width="210" />
-
-```
-rain@darkwinter
--------------------------
-🦇 Founder of darkwinter.lol
-🕸️ Web dev & Discord bot maker
-🥀 Likes things dark and pretty
-💀 TypeScript · JavaScript · Python
-🌙 Next.js · React · Supabase
-⛓️ Also made: Rainify
-🖤 Snow, night skies, music ⸸
-```
+  <a href="https://darkwinter.lol"><img src="https://readme-typing-svg.demolab.com?font=UnifrakturMaguntia&size=42&pause=1400&color=C9184A&center=true&vCenter=true&width=560&height=70&lines=Rain%27s+crypt;welcome+to+darkwinter" alt="Rain's crypt" /></a>
 </p>
 
-<br clear="left">
-
-<h2 align="center"> ⸸ 𝕸𝖞 𝕻𝖗𝖔𝖏𝖊𝖈𝖙𝖘 ⸸ </h2>
 <p align="center">
-  <img src="assets/projects.gif" style="max-width: 100%;">
+  <img src="https://komarev.com/ghpvc/?username=darkwinterr&color=8a0f2e&style=flat-square&label=souls+who+visited" alt="Profile views" />
 </p>
+
+<p align="center">
+  <img src="assets/about.png" width="100%" alt="rain@darkwinter: founder of darkwinter.lol, builds bio-link pages, Discord bots and themes" />
+</p>
+
+<br>
+
+<p align="center"><img src="assets/h-projects.png" width="100%" alt="My Projects" /></p>
+
+<p align="center">
+  <img src="assets/projects.gif" width="100%" alt="" />
+</p>
+
 <table>
   <tr>
     <td valign="top" width="50%">
-      <h3>🦇 𝕯𝖆𝖗𝖐𝖜𝖎𝖓𝖙𝖊𝖗</h3>
-      <ul>
-        <li>𝐖𝐞𝐛𝐬𝐢𝐭𝐞: <a href="https://darkwinter.lol">𝐝𝐚𝐫𝐤𝐰𝐢𝐧𝐭𝐞𝐫.𝐥𝐨𝐥</a></li>
-        <li>𝐉𝐨𝐢𝐧: <a href="https://darkwinter.lol/signup">𝐂𝐥𝐚𝐢𝐦 𝐲𝐨𝐮𝐫 𝐩𝐚𝐠𝐞</a></li>
-        <li>𝐁𝐨𝐭: <a href="https://darkwinter.lol/winterbot">𝐖𝐢𝐧𝐭𝐞𝐫𝐁𝐨𝐭</a></li>
-        <li>𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲: <a href="https://discord.gg/VbeTum3NyN">𝐃𝐚𝐫𝐤𝐰𝐢𝐧𝐭𝐞𝐫 𝐃𝐢𝐬𝐜𝐨𝐫𝐝</a></li>
-      </ul>
+      <h3>🦇 Darkwinter</h3>
+      <p>
+        <a href="https://darkwinter.lol"><b>darkwinter.lol</b></a> · the site<br>
+        <a href="https://darkwinter.lol/signup"><b>Claim your page</b></a> · free sign-up<br>
+        <a href="https://darkwinter.lol/winterbot"><b>WinterBot</b></a> · our Discord bot<br>
+        <a href="https://discord.gg/VbeTum3NyN"><b>Discord server</b></a> · come hang out
+      </p>
     </td>
     <td valign="top" width="50%">
-      <h3>🕸️ 𝕺𝖙𝖍𝖊𝖗 𝕿𝖍𝖎𝖓𝖌𝖘</h3>
-      <ul>
-        <li>𝐒𝐩𝐨𝐭𝐢𝐟𝐲: <a href="https://github.com/darkwinterr/rainify">𝐑𝐚𝐢𝐧𝐢𝐟𝐲</a></li>
-        <li>𝐃𝐢𝐬𝐜𝐨𝐫𝐝: <a href="https://github.com/darkwinterr/outfit-maker-bot">𝐎𝐮𝐭𝐟𝐢𝐭 𝐌𝐚𝐤𝐞𝐫 𝐛𝐨𝐭</a></li>
-        <li>𝐏𝐫𝐨𝐟𝐢𝐥𝐞: <a href="https://github.com/darkwinterr/darkwinterr">𝐓𝐡𝐢𝐬 𝐩𝐚𝐠𝐞</a></li>
-      </ul>
+      <h3>🥀 Other work</h3>
+      <p>
+        <a href="https://github.com/darkwinterr/rainify"><b>Rainify</b></a> · a new look for Spotify<br>
+        <a href="https://github.com/darkwinterr/outfit-maker-bot"><b>Outfit Maker bot</b></a> · Discord setup &amp; verification<br>
+        <a href="https://darkwinter.lol/rain"><b>My Darkwinter page</b></a> · all my links
+      </p>
     </td>
   </tr>
 </table>
 
+<br>
 
-<h2 align="center"> ⸸ 𝖂𝖍𝖊𝖓 𝕴 𝕮𝖔𝖉𝖊 ⸸ </h2>
+<p align="center"><img src="assets/h-code.png" width="100%" alt="When I Code" /></p>
 
-────☾ ✟ ☽──── **472** commits on Darkwinter so far ────☾ ✟ ☽────
+<p align="center">
+  <img src="assets/stats-time.png" width="100%" alt="Most commits happen in the morning" />
+</p>
+<p align="center">
+  <img src="assets/stats-days.png" width="100%" alt="Busiest on Wednesdays" />
+</p>
 
-**I'm an Early Bird 🌅** (even goths need sunlight sometimes)
+<br>
 
-```text
-🌅 Morning                231 commits         ████████████░░░░░░░░░░░░░   48.94 %
-🌆 Daytime                79 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.74 %
-🌃 Evening                102 commits         █████░░░░░░░░░░░░░░░░░░░░   21.61 %
-🌙 Night                  60 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.71 %
-```
-📅 **I'm Most Productive on Wednesday**
+<p align="center"><img src="assets/h-contact.png" width="100%" alt="Contact Me" /></p>
 
-```text
-Monday                   18 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 %
-Tuesday                  69 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.62 %
-Wednesday                129 commits         ███████░░░░░░░░░░░░░░░░░░   27.33 %
-Thursday                 76 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.10 %
-Friday                   98 commits          █████░░░░░░░░░░░░░░░░░░░░   20.76 %
-Saturday                 72 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.25 %
-Sunday                   10 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 %
-```
+<img src="assets/contact.gif" align="left" width="280" alt="" />
 
- Last Updated on 03/12/2026
-
-
-<h2 align="center"> ⸸ 𝕮𝖔𝖓𝖙𝖆𝖈𝖙 𝕸𝖊 ⸸ </h2>
-<div align="center">
-  <img src="assets/contact.gif"
-    align="left"
-    width = 300px
-    height = auto>
-</div>
 <br>
 
 <p align="center">
-  𝙵𝚎𝚎𝚕 𝚏𝚛𝚎𝚎 𝚝𝚘 𝚛𝚎𝚊𝚌𝚑 𝚘𝚞𝚝 (｡•̀ᴗ-)✧
+  <i>Feel free to reach out.</i>
   <br>
-  𝙸 𝚊𝚗𝚜𝚠𝚎𝚛 𝚏𝚊𝚜𝚝𝚎𝚛 𝚊𝚏𝚝𝚎𝚛 𝚍𝚊𝚛𝚔 ☾
+  <i>I answer faster after dark.</i> 🌙
+  <br><br>
+  ✟ ─── ☾ ─── ✟
+  <br><br>
+  <a href="https://darkwinter.lol/rain"><img src="https://img.shields.io/badge/darkwinter.lol%2Frain-8a0f2e?style=for-the-badge&labelColor=1a0a10" alt="My page" /></a>
   <br>
+  <a href="https://discord.gg/VbeTum3NyN"><img src="https://img.shields.io/badge/Discord-8a0f2e?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a0a10" alt="Discord" /></a>
   <br>
-  †˚₊‧⸸‧₊˚†˚₊‧⸸‧₊˚†
-  <br>
-</p>
-
-<p align="center">
-<a href="https://darkwinter.lol" target="_blank">
-  <img src="https://img.shields.io/badge/%E2%9D%84_darkwinter.lol-2b0a14?style=for-the-badge" alt="Website Badge"/>
-</a>
-<a href="https://darkwinter.lol/rain" target="_blank">
-  <img src="https://img.shields.io/badge/%E2%80%A0_my_page-2b0a14?style=for-the-badge" alt="My Darkwinter page"/>
-</a>
-<a href="https://discord.gg/VbeTum3NyN" target="_blank">
-  <img src="https://img.shields.io/badge/Darkwinter_Discord-0d0d0d?style=for-the-badge&logo=discord&logoColor=5865F2&logoSize=auto&labelColor=2b0a14" alt="Discord Badge"/>
-</a>
-<a href="https://github.com/darkwinterr" target="_blank">
-  <img src="https://img.shields.io/badge/darkwinterr-0d0d0d?style=for-the-badge&logo=github&logoColor=white&logoSize=auto&labelColor=2b0a14" alt="GitHub Badge"/>
-</a>
+  <a href="https://github.com/darkwinterr"><img src="https://img.shields.io/badge/GitHub-8a0f2e?style=for-the-badge&logo=github&logoColor=white&labelColor=1a0a10" alt="GitHub" /></a>
 </p>
 
 <br clear="left">
+
+<p align="center"><sub>🖤 stay cold · last updated December 2026</sub></p>
