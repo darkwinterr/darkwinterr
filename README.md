@@ -23,18 +23,18 @@
     <td valign="top" width="50%">
       <h3>❄️ Darkwinter</h3>
       <p>
-        <a href="https://darkwinter.lol"><b>darkwinter.lol</b></a> · the site<br>
-        <a href="https://darkwinter.lol/signup"><b>Claim your page</b></a> · free sign-up<br>
-        <a href="https://darkwinter.lol/winterbot"><b>WinterBot</b></a> · our Discord bot<br>
-        <a href="https://discord.gg/VbeTum3NyN"><b>Discord server</b></a> · come hang out
+        <a href="https://darkwinter.lol"><b>darkwinter.lol</b></a> · your whole online self on one snowy page<br>
+        <a href="https://darkwinter.lol/signup"><b>Claim your page</b></a> · free, takes a minute<br>
+        <a href="https://darkwinter.lol/winterbot"><b>WinterBot</b></a> · help, giveaways and moderation on Discord<br>
+        <a href="https://discord.gg/VbeTum3NyN"><b>Discord server</b></a> · updates, support and good company
       </p>
     </td>
     <td valign="top" width="50%">
       <h3>🌙 Other work</h3>
       <p>
-        <a href="https://github.com/darkwinterr/rainify"><b>Rainify</b></a> · a new look for Spotify<br>
-        <a href="https://github.com/darkwinterr/outfit-maker-bot"><b>Outfit Maker bot</b></a> · Discord setup &amp; verification<br>
-        <a href="https://darkwinter.lol/rain"><b>My Darkwinter page</b></a> · all my links
+        <a href="https://github.com/darkwinterr/rainify"><b>Rainify</b></a> · a full Spotify makeover with 30+ add-ons and themes<br>
+        <b>Outfit Maker bot</b> · one-command Discord setup with button verification<br>
+        <a href="https://darkwinter.lol/rain"><b>My Darkwinter page</b></a> · every link of mine in one place
       </p>
     </td>
   </tr>
