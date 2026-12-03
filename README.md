@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=UnifrakturCook&size=34&pause=1200&color=c9184a&center=true&vCenter=true&width=520&height=60&lines=Rain%27s+crypt+%E2%80%A0;welcome+to+darkwinter+%E2%98%BE)](https://darkwinter.lol)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=UnifrakturMaguntia&size=40&pause=1200&color=c9184a&center=true&vCenter=true&width=520&height=60&lines=Rain%27s+crypt+%E2%80%A0;welcome+to+darkwinter+%E2%98%BE)](https://darkwinter.lol)
 
 <!---
 Show profile views
@@ -14,12 +14,12 @@ Show profile views
 rain@darkwinter
 -------------------------
 🦇 Founder of darkwinter.lol
-🕸️ Building bio-link pages, Discord bots and themes
-🥀 Likes things dark, cold and pretty
-💀 Languages: TypeScript, JavaScript, Python
-🌙 Stack: Next.js, React, Tailwind, Supabase
-⛓️ Also made: Rainify and the Outfit Maker bot
-🖤 Snow, night skies and music on repeat ⸸
+🕸️ Web dev & Discord bot maker
+🥀 Likes things dark and pretty
+💀 TypeScript · JavaScript · Python
+🌙 Next.js · React · Supabase
+⛓️ Also made: Rainify
+🖤 Snow, night skies, music ⸸
 ```
 </p>
 
@@ -37,7 +37,7 @@ rain@darkwinter
         <li>𝐖𝐞𝐛𝐬𝐢𝐭𝐞: <a href="https://darkwinter.lol">𝐝𝐚𝐫𝐤𝐰𝐢𝐧𝐭𝐞𝐫.𝐥𝐨𝐥</a></li>
         <li>𝐉𝐨𝐢𝐧: <a href="https://darkwinter.lol/signup">𝐂𝐥𝐚𝐢𝐦 𝐲𝐨𝐮𝐫 𝐩𝐚𝐠𝐞</a></li>
         <li>𝐁𝐨𝐭: <a href="https://darkwinter.lol/winterbot">𝐖𝐢𝐧𝐭𝐞𝐫𝐁𝐨𝐭</a></li>
-        <li>𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲: <a href="https://discord.gg/PEtD3emy6P">𝐃𝐚𝐫𝐤𝐰𝐢𝐧𝐭𝐞𝐫 𝐃𝐢𝐬𝐜𝐨𝐫𝐝</a></li>
+        <li>𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲: <a href="https://discord.gg/VbeTum3NyN">𝐃𝐚𝐫𝐤𝐰𝐢𝐧𝐭𝐞𝐫 𝐃𝐢𝐬𝐜𝐨𝐫𝐝</a></li>
       </ul>
     </td>
     <td valign="top" width="50%">
@@ -102,7 +102,10 @@ Sunday                   10 commits          █░░░░░░░░░░�
 <a href="https://darkwinter.lol" target="_blank">
   <img src="https://img.shields.io/badge/%E2%9D%84_darkwinter.lol-2b0a14?style=for-the-badge" alt="Website Badge"/>
 </a>
-<a href="https://discord.gg/PEtD3emy6P" target="_blank">
+<a href="https://darkwinter.lol/rain" target="_blank">
+  <img src="https://img.shields.io/badge/%E2%80%A0_my_page-2b0a14?style=for-the-badge" alt="My Darkwinter page"/>
+</a>
+<a href="https://discord.gg/VbeTum3NyN" target="_blank">
   <img src="https://img.shields.io/badge/Darkwinter_Discord-0d0d0d?style=for-the-badge&logo=discord&logoColor=5865F2&logoSize=auto&labelColor=2b0a14" alt="Discord Badge"/>
 </a>
 <a href="https://github.com/darkwinterr" target="_blank">
