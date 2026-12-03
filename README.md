@@ -1,25 +1,36 @@
 <div align="center">
 
-# Hi, I'm Rain ❄️
+<img src="assets/banner.svg" alt="Hi, I'm Rain" width="100%" />
 
-I love building software, mostly for the web and Discord.
+<br/><br/>
+
+<img src="assets/h-about.svg" alt="About me" width="100%" />
+
+I build websites, Discord bots and themes, and I like making things look good.<br/>
+Right now most of my time goes into **[Darkwinter](https://darkwinter.lol)**, a bio-link site with a snowy glass look.
+
+<br/>
+
+<img src="assets/h-projects.svg" alt="Projects" width="100%" />
+
+<a href="https://darkwinter.lol"><img src="assets/card-darkwinter.svg" alt="Darkwinter" width="32%" /></a>
+<a href="https://github.com/darkwinterr/rainify"><img src="assets/card-rainify.svg" alt="Rainify" width="32%" /></a>
+<img src="assets/card-outfit.svg" alt="Outfit Maker bot" width="32%" />
+
+<br/><br/>
+
+<img src="assets/h-tools.svg" alt="What I use" width="100%" />
+
+<img src="https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61dafb" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178c6" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3ecf8e" alt="Supabase" />
+<img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=ffd43b" alt="Python" />
+<img src="https://img.shields.io/badge/Discord_bots-0d1117?style=for-the-badge&logo=discord&logoColor=5865f2" alt="Discord bots" />
+
+<br/><br/>
+
+<sub>❄️ Stay frosty</sub>
 
 </div>
-
-## What I'm working on
-
-| Project | What it is |
-| --- | --- |
-| **[Darkwinter](https://darkwinter.lol)** | A bio-link site with profile cards, music, badges and a Hall of Fame. |
-| **[Rainify](https://github.com/darkwinterr/rainify)** | A new look and new features for Spotify. |
-| **My Outfit Maker bot** | A Discord bot for server setup and verification. |
-
-## What I use
-
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=38bdf8)
-![Supabase](https://img.shields.io/badge/Supabase-1c1c1c?style=flat-square&logo=supabase&logoColor=3ecf8e)
-![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
-![Discord.js](https://img.shields.io/badge/Discord_bots-5865f2?style=flat-square&logo=discord&logoColor=white)
