@@ -8,7 +8,7 @@ Show profile views
 </p> <br>
 
 <p>
-<img align="left" src="assets/profile.png" width="300" />
+<img align="left" src="assets/profile.png" width="210" />
 
 ```
 rain@darkwinter
