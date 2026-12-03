@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://darkwinter.lol"><img src="https://readme-typing-svg.demolab.com?font=UnifrakturMaguntia&size=42&pause=1400&color=6E9CFF&center=true&vCenter=true&width=560&height=70&lines=Rain%27s+crypt;welcome+to+darkwinter" alt="Rain's crypt" /></a>
+  <a href="https://darkwinter.lol"><img src="https://readme-typing-svg.demolab.com?font=UnifrakturMaguntia&size=42&pause=1400&color=6E9CFF&center=true&vCenter=true&width=720&height=70&lines=Rain%27s+crypt;welcome+to+darkwinter" alt="Rain's crypt" /></a>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 <p align="center"><img src="assets/h-projects.png" width="100%" alt="My Projects" /></p>
 
 <p align="center">
-  <img src="assets/projects.gif" width="100%" alt="" />
+  <img src="assets/sky-wide.gif" width="100%" alt="" />
 </p>
 
 <table>
@@ -55,7 +55,7 @@
 
 <p align="center"><img src="assets/h-contact.png" width="100%" alt="Contact Me" /></p>
 
-<img src="assets/contact.gif" align="left" width="280" alt="" />
+<img src="assets/sky-moon.gif" align="left" width="280" alt="" />
 
 <br>
 
