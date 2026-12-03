@@ -35,8 +35,8 @@ rain@darkwinter
       <h3>🦇 𝕯𝖆𝖗𝖐𝖜𝖎𝖓𝖙𝖊𝖗</h3>
       <ul>
         <li>𝐖𝐞𝐛𝐬𝐢𝐭𝐞: <a href="https://darkwinter.lol">𝐝𝐚𝐫𝐤𝐰𝐢𝐧𝐭𝐞𝐫.𝐥𝐨𝐥</a></li>
-        <li>𝐏𝐫𝐨𝐟𝐢𝐥𝐞𝐬: <a href="https://darkwinter.lol/explore">𝐁𝐢𝐨-𝐥𝐢𝐧𝐤 𝐩𝐚𝐠𝐞𝐬 & 𝐩𝐫𝐨𝐟𝐢𝐥𝐞 𝐜𝐚𝐫𝐝𝐬</a></li>
-        <li>𝐔𝐩𝐝𝐚𝐭𝐞𝐬: <a href="https://darkwinter.lol/changelog">𝐔𝐩𝐝𝐚𝐭𝐞 𝐥𝐨𝐠</a></li>
+        <li>𝐉𝐨𝐢𝐧: <a href="https://darkwinter.lol/signup">𝐂𝐥𝐚𝐢𝐦 𝐲𝐨𝐮𝐫 𝐩𝐚𝐠𝐞</a></li>
+        <li>𝐁𝐨𝐭: <a href="https://darkwinter.lol/winterbot">𝐖𝐢𝐧𝐭𝐞𝐫𝐁𝐨𝐭</a></li>
         <li>𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲: <a href="https://discord.gg/PEtD3emy6P">𝐃𝐚𝐫𝐤𝐰𝐢𝐧𝐭𝐞𝐫 𝐃𝐢𝐬𝐜𝐨𝐫𝐝</a></li>
       </ul>
     </td>
